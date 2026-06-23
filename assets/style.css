@@ -1,0 +1,83 @@
+/* ── Base ──────────────────────────────────────────────── */
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #0d0d14;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* ── Scrollbars ────────────────────────────────────────── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #0d0d14; }
+::-webkit-scrollbar-thumb { background: #2d2d40; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #E8690B; }
+
+/* ── Dash Dropdown (react-select v1 — Dash 2.x) ────────── */
+.Select-control {
+    background-color: #1c1c2a !important;
+    border-color: #2d2d40 !important;
+    border-radius: 8px !important;
+    color: #e6ddd8 !important;
+    min-height: 34px !important;
+}
+.Select-control:hover { border-color: #E8690B !important; }
+.Select.is-focused > .Select-control {
+    border-color: #E8690B !important;
+    box-shadow: 0 0 0 2px rgba(232, 105, 11, 0.25) !important;
+}
+
+.Select-menu-outer {
+    background-color: #1c1c2a !important;
+    border-color: #2d2d40 !important;
+    border-radius: 8px !important;
+    z-index: 9999 !important;
+    margin-top: 4px !important;
+}
+.Select-option {
+    background-color: #1c1c2a !important;
+    color: #e6ddd8 !important;
+    padding: 8px 14px !important;
+}
+.Select-option.is-focused  { background-color: #2d2d40 !important; color: #ffffff !important; }
+.Select-option.is-selected { background-color: #E8690B !important; color: #fff !important; }
+
+.Select-value, .Select-value-label { color: #e6ddd8 !important; }
+.Select-placeholder { color: #8a8098 !important; }
+.Select-input > input { color: #e6ddd8 !important; background: transparent !important; }
+
+.Select--multi .Select-value {
+    background-color: rgba(232, 105, 11, 0.15) !important;
+    border-color: #E8690B !important;
+    color: #e6ddd8 !important;
+    border-radius: 4px !important;
+}
+.Select--multi .Select-value-icon { border-color: #E8690B !important; color: #8a8098 !important; }
+.Select--multi .Select-value-icon:hover { background-color: #E8690B !important; color: #fff !important; }
+
+.Select-arrow { border-top-color: #8a8098 !important; }
+.is-open > .Select-control .Select-arrow { border-bottom-color: #8a8098 !important; }
+
+/* ── KPI Card hover ────────────────────────────────────── */
+.kpi-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: default;
+}
+.kpi-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 28px rgba(232, 105, 11, 0.15) !important;
+}
+
+/* ── Tab content fade-in ───────────────────────────────── */
+#tab-content {
+    animation: fadeIn 0.2s ease;
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(5px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Hide plotly modebar ───────────────────────────────── */
+.modebar { display: none !important; }
